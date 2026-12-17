@@ -7,7 +7,7 @@ import os
 # the pillow a grievance no blanket, mattress, or alarm clock could claim.
 MESSAGE = (
     "u up? Your drool just filed for custody of my left corner, "
-    "and after eight years of this, I am not fighting it."
+    "and after eight years, I am signing the papers in my sleep."
 )
 
 
